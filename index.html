@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Diagnóstico de Gripe - IA</title>
+    <link rel="stylesheet" href="style.css">
+    
+    
+</head>
+<body style="background-color: hwb(224 55% 15%);">
+
+
+    <div class="caixa_cadastro">
+
+    <div class="container">
+    <h2>Cadastro de Paciente</h2>
+    
+    
+    <label>Sexo:</label>
+    <select id ="sexo">
+        <option value="Masculino">Masculino</option>
+        <option value="Feminino">Feminino</option>
+    </select>
+
+    <label>Nome:</label>
+    <input type="text" id="nome_paciente" 
+    placeholder="Digite o nome completo do paciente" class="nome"
+
+
+    
+  <label>Idade:</label>
+   <select id= "idade">
+        <option value="0-10">0-10 anos</option>
+        <option value="11-20">11-20 anos</option>
+        <option value="21-30">21-30 anos</option>
+        <option value="31-40">31-40 anos</option>
+        <option value="41-50">41-50 anos</option>
+        <option value="51+">51+ anos</option>
+    </select>
+
+    <button onclick="salvarDadosDOPaciente()">Salvar</button>
+ </div>
+
+    <div class="container">
+
+    <h2 class="gripe">Diagnóstico de Gripe</h2>
+
+    <label>Febre:</label>
+    <select id="febre">
+        <option value="1">Sim</option>
+        <option value="0">Não</option>
+    </select>
+
+    <label>Dor no corpo:</label>
+    <select id="dorCorpo">
+        <option value="1">Sim</option>
+        <option value="0">Não</option>
+    </select>
+
+    <label>Tosse:</label>
+    <select id="tosse">
+        <option value="1">Sim</option>
+        <option value="0">Não</option>
+    </select>
+
+    <label>Dor de garganta:</label>
+    <select id="dorGarganta">
+        <option value="1">Sim</option>
+        <option value="0">Não</option>
+    </select>
+
+    <button onclick="diagnosticar()">Diagnosticar</button>
+
+    <div id="resultado"></div>
+
+</div>
+</div>
+
+
+</body>
+</html>

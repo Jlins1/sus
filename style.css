@@ -1,0 +1,83 @@
+*{
+
+   margin: 0;
+   padding:0;
+   box-sizing: border-box;
+
+
+}
+.nome {
+
+     width: 100%;
+    padding: 10px;      /* aumenta altura */
+    font-size: 16px;
+    margin-top: 5px;
+}
+
+body {
+
+    
+    font-family: Arial, sans-serif;
+    background: #575dce;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.container {
+    
+    width: 350px;
+    padding: 20px;
+    background: hwb(224 31% 14%);
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+    
+}
+
+.caixa_cadastro {
+
+    display: flex;        
+    gap: 30px;             
+    padding: 20px;
+    
+
+}
+
+
+.nome {
+
+    margin-top: 15px;
+    padding: 5px;
+    margin-top: 10px;
+    display: block;
+    
+    
+}
+
+.gripe {
+    text-align: center;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+}
+
+select, button {
+    width: 100%;
+    padding: 5px;
+    margin-top: 5px;
+}
+
+button {
+    margin-top: 15px;
+    cursor: pointer;
+}
+
+#resultado {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
